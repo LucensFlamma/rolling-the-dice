@@ -17,7 +17,7 @@ public class RollingTheDiceGame {
 
     public GameResult start() {
         Random random = new Random();
-        computerNumber = random.nextInt(5) + 1;
+        computerNumber = random.nextInt(100) + 1;
 
         System.out.println("Компьютер загадал число от 1 до 100. Попробуй угадать!");
 
